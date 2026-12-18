@@ -1,5 +1,7 @@
 # claude-flip
 
+[![CI](https://github.com/alliecatowo/claude-flip/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/claude-flip/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Approve or deny Claude Code permission requests with the physical D-pad of a Flipper Zero.
 
 When Claude Code wants to run a command or edit a file, your Flipper buzzes and shows the request. Press a button to allow or deny. No keyboard needed.
